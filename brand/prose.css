@@ -1,0 +1,13 @@
+.kb.prose .kb-unit{padding-bottom:56px}
+.kb.prose .kb-unit p{max-width:41em}
+.prose .comparison{margin-top:24px;align-items:stretch;gap:32px}
+.prose .comparison>div{padding:20px 24px 26px 0;border-top:1px solid var(--kb-rule)}
+.prose .comparison>div+div{background:var(--kb-wash);padding-inline:24px;border-color:var(--kb-action)}
+.prose h3{color:var(--kb-link);font-size:16px;margin:0 0 9px}
+.prose .comparison p{font-size:20px;line-height:1.8;margin:0;color:var(--kb-ink)}
+.prose article{margin-top:16px;background:var(--kb-wash);padding:26px 32px}
+.prose .copyrow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.prose .copyrow h3{font-size:20px;margin:0;color:var(--kb-ink)}
+.prose pre{color:var(--kb-text);font:17px/1.75 system-ui,sans-serif;margin:0;max-width:76ch}
+.prose blockquote{margin:22px 0;max-width:41em}
+@media(max-width:680px){.prose .comparison{gap:4px}.prose .comparison p{font-size:18px}.prose article{padding:18px}.prose .comparison>div+div{padding:18px}.prose pre{font-size:16px}.kb.prose .kb-unit{padding-bottom:34px}}
