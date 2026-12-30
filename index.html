@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>好好说话 | 中文写作提示词</title><link rel="stylesheet" href="brand/tokens.css"><link rel="stylesheet" href="brand/brand.css"><link rel="stylesheet" href="brand/prose.css">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>好好说话 | 中文写作 Skill 和提示词</title><meta name="description" content="试读中文改稿前后的差别，下载好好说话 Skill，或复制日常交流、博客、报告和讲稿可用的写作提示词。"><link rel="stylesheet" href="brand/tokens.css"><link rel="stylesheet" href="brand/brand.css"><link rel="stylesheet" href="brand/prose.css">
  <noscript><style>body.kb button:not(#toggle-word-inline),.kb [role=tablist],.kb .kb-js{display:none!important}.kb #toggle-word-inline{pointer-events:none;display:inline;padding:0;border:0}.kb .prompt-pre.is-collapsed{max-height:none}.kb .kb-fallback{display:block}</style></noscript>
- <script defer src="brand/reader.js"></script><style id="opening-layout">
+ <script defer src="brand/reader.js?v=prose010"></script><style id="opening-layout">
 .opening{color:var(--kb-ink,var(--ink));min-width:0}
 .opening>*{min-width:0}
 .opening .emblem{display:block;height:auto;max-width:100%;width:108px;object-fit:contain;margin:0}
@@ -30,15 +30,45 @@ body.kb .kb-nav nav a{min-height:44px}
 .kb.prose #compare .comparison p{font:500 24px/1.85 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.015em}
 .kb.prose #compare #revised{font-weight:600;color:var(--kb-ink);background:linear-gradient(transparent 79%,var(--kb-mark) 79% 90%,transparent 90%);display:inline}
 .kb.prose #why{max-width:none;margin:6px 0 0;border-left:3px solid var(--kb-orange);padding:6px 0 6px 17px;grid-column:1/-1;font-size:16px}
-@media(max-width:780px){.kb.prose .opening{display:grid;grid-template-columns:1fr 73px;gap:9px;padding:23px 0 5px}.kb.prose .opening>div{display:contents}.kb.prose .opening .emblem{width:72px;grid-area:1/2}.kb.prose .opening h1{font-size:26px;text-wrap:pretty}.kb.prose .opening .kb-lead,.kb.prose .opening .kb-actions{grid-column:1/-1;justify-content:flex-start;margin:0}
+@media(max-width:780px){.kb.prose .opening{display:grid;grid-template-columns:1fr 73px;gap:9px;padding:23px 0 5px}.kb.prose .opening>div{display:contents}.kb.prose .opening .emblem{width:72px;grid-area:1/2}.kb.prose .opening h1{font-size:clamp(21px,6.65vw,26px);text-wrap:balance}.kb.prose .opening h1 span{display:inline-block}.kb.prose .opening .kb-lead,.kb.prose .opening .kb-actions{grid-column:1/-1;justify-content:flex-start;margin:0}
 .kb.prose #compare{display:block;padding-top:10px}.kb.prose #compare .kb-kicker{margin-bottom:6px}.kb.prose #compare .comparison{display:block}.kb.prose #compare .comparison>div{padding:13px 0 17px}.kb.prose #compare .comparison p{font-size:19px;line-height:1.8}.kb.prose #compare h3{margin-bottom:6px}.kb.prose #why{font-size:15px;margin-top:14px}}
-.kb.prose #prompts button{min-width:44px;min-height:44px}</style>
-</head><body class="kb prose"><header class="kb-header" id="kb-home"><div class="kb-nav"><a class="kb-sign" href="#top"><span>好好说话</span></a><nav aria-label="页面导航"><a href="#compare">修改示例</a><a href="#prompts">长短两版</a><a href="#usage">使用方法</a></nav><a class="kb-git" href="https://github.com/fei0810/bear-anti-ai-slop-zh">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></header><main id="main"><section class="opening" id="top"><div><h1 id="kb-title">删掉<em>套话</em>，这句话还剩什么？</h1><p class="kb-lead">写工作进度时，读者想知道谁做了什么，事情卡在哪里。</p></div><div class="editor"><img src="brand/post.webp" width="351" height="283" class="kb-mascot emblem" alt=""><div class="kb-actions"><a href="#compare" class="kb-go">看两版改稿</a><a class="kb-second" href="#prompts">复制提示词</a></div></div></section><section id="compare" class="kb-unit kb-rule"><p class="kb-kicker">两组虚构的工作片段，信息均来自原句。</p>
+.kb.prose #prompts button{min-width:44px;min-height:44px}
+.kb.prose #skill{padding-bottom:34px}
+.kb.prose #skill h2{margin:0 0 10px}
+.kb.prose #skill p{margin:0 0 14px}
+.kb.prose #skill .kb-actions{margin-top:18px;gap:8px 24px}
+.kb.prose #skill .kb-actions a{font-size:16px;white-space:normal}
+.kb.prose #skill .kb-actions .kb-go{white-space:nowrap}
+.kb.prose #skill .kb-actions .kb-second{text-decoration:underline;text-underline-offset:5px}
+.kb.prose #skill .kb-source{margin:16px 0 0;max-width:none}
+.kb.prose #base{max-width:41em;font:17px/1.85 var(--kb-font)}
+.kb.prose :is(a,button):focus-visible{outline:3px solid var(--kb-link);outline-offset:4px}
+@media(max-width:680px){.kb.prose #skill .kb-source{padding:13px 16px;font-size:16px}.kb.prose #skill .kb-actions{gap:0 16px}.kb.prose #skill .kb-actions a{font-size:15px}.kb.prose #skill .kb-actions .kb-go{flex-basis:100%;justify-content:center;margin-bottom:6px}.kb.prose #base{font-size:16px}.kb.prose #prompts .kb-tab{margin-right:15px}}
+</style>
+</head><body class="kb prose"><header class="kb-header" id="kb-home"><div class="kb-nav"><a class="kb-sign" href="#top"><span>好好说话</span></a><nav aria-label="页面导航"><a href="#compare">修改示例</a><a href="#skill">写作 Skill</a><a href="#prompts">提示词</a><a href="#usage">怎么用</a></nav><a class="kb-git" href="https://github.com/fei0810/bear-anti-ai-slop-zh">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></header><main id="main"><section class="opening" id="top"><div><h1 id="kb-title">删掉<em>套话</em>，<span>这句话还剩什么？</span></h1><p class="kb-lead">把进度写具体，把没定的事说清楚。</p></div><div class="editor"><img src="brand/post.webp" width="351" height="283" class="kb-mascot emblem" alt=""><div class="kb-actions"><a href="#skill" class="kb-go">安装 Skill</a><a class="kb-second" href="#prompts">复制提示词</a></div></div></section><section id="compare" class="kb-unit kb-rule"><p class="kb-kicker">两组虚构的工作片段，信息均来自原句。</p>
  <div class="edits"><button id="edit1" class="kb-tab" aria-pressed="true">交代进度</button><button id="edit2" class="kb-tab" aria-pressed="false">约定时间</button></div>
- <div class="kb-split comparison"><div><h3>原句</h3><p id="original">我们在访谈方面取得了积极进展，已完成八位用户中的六位，其余两位仍待约时间。</p></div><div><h3>改后</h3><p id="revised">我们已经访谈了六位用户，另两位还没约好时间。</p></div></div>
+ <div class="kb-split comparison"><div><h3>原句</h3><p id="original">我们在访谈方面取得了积极进展，已完成八位用户中的六位，其余两位仍待约时间。</p></div><div><h3>改后</h3><p id="revised">八位用户中，我们已经访谈了六位，另两位还没约好时间。</p></div></div>
  <p class="kb-caption" id="why">“积极进展”可以删掉。六位已完成，两位待约，读者自己就能判断进度。</p></section>
- <section id="prompts" class="kb-unit kb-rule"><h2 class="kb-title">复制到常用的 AI 工具</h2><p>两版都是英文原文，包含中文写作要求。输入框有长度限制时，先用短版。</p>
- <button class="kb-tab" id="shortBtn" aria-controls="panelShort" aria-pressed="true">短版</button><button class="kb-tab" id="fullBtn" aria-controls="panelLong" aria-pressed="false">完整版</button><article id="panelShort"><div class="copyrow"><h3>短版提示词</h3><div><button class="kb-button" id="copyShort">复制短版提示词</button><span class="kb-copy-feedback" role="status"></span></div></div><pre lang="en" id="short">Write in clear, concise paragraphs: main point first, one idea each; lists only for truly parallel or sequential content. Use plain words, concrete examples, precise verbs; state your point directly, no invented labels or canned transitions. In Chinese, compose naturally from the start; never translate from English.
+ <section id="skill" class="kb-unit kb-rule" aria-labelledby="skill-heading">
+ <h2 class="kb-title" id="skill-heading">用「好好说话」写稿</h2>
+ <p>把原文和用途告诉助手。回消息可以只改一句，写报告要让同事知道该定什么，写讲稿则要让听众跟得上。你没说过的经历、感受和承诺，都不该替你加上。</p>
+ <blockquote class="kb-source">用 $bear-prose-zh 看看这句通知。「周三前检查漏水的地方，修理时间另定。」读者会以为周三前就能修好吗？先别改。</blockquote>
+ <div class="kb-actions">
+ <a id="download-skill" class="kb-go" href="https://github.com/fei0810/bear-anti-ai-slop-zh/releases/latest/download/bear-prose-zh.zip">下载 Skill 压缩包</a>
+ <a class="kb-second" href="https://github.com/fei0810/bear-anti-ai-slop-zh/blob/main/docs/usage.md">安装与更新</a>
+ <a class="kb-second" href="https://github.com/fei0810/bear-anti-ai-slop-zh/blob/main/skills/bear-prose-zh/references/examples.md">17 个改稿案例</a>
+ <a class="kb-second" href="https://github.com/fei0810/bear-anti-ai-slop-zh/blob/main/skills/bear-prose-zh/references/one-story.md">同一份材料的三种写法</a>
+ </div></section>
+ <section id="prompts" class="kb-unit kb-rule"><h2 class="kb-title">复制提示词</h2><p>日常交流可以先试中文基础版。原来的短版和完整版也都保留，选一份就好。</p>
+ <button class="kb-tab" id="baseBtn" aria-controls="panelBase" aria-pressed="true">中文基础版</button><button class="kb-tab" id="shortBtn" aria-controls="panelShort" aria-pressed="false">短版</button><button class="kb-tab" id="fullBtn" aria-controls="panelLong" aria-pressed="false">完整版</button><article id="panelBase"><div class="copyrow"><h3>通用中文提示词</h3><div><button class="kb-button" id="copyBase">复制中文基础版</button><span class="kb-copy-feedback" role="status"></span></div></div><pre id="base">用自然的中文，回应对方眼下关心的事。语气和详略看场合。商量事情时，说说你的看法和理由。可以表达关心，别替人感慨。别把小事拔高，也别硬凑金句。
+
+把事情说具体。能说清谁做了什么、有什么变化，就别用大词和黑话代替。术语更准确时就用。对方不熟悉，可以借他刚提到的事来解释。
+
+别编造事实。确定的事直接说，没把握就说清哪里不确定。把会影响理解或行动的条件和例外放在相关判断旁边。改写或转述时保留原意和语气，别把“争取”写成“保证”。
+
+删掉空泛的免责声明和重复的提醒。说错了就指出错在哪，直接更正，不必先替自己辩解。
+
+把相关的话连起来说。内容多了就按意思分段。别把几层意思挤在一起，也别一句一行。能顺着讲清楚就不分点。需要标题时，直接写内容，默认不编号。说清楚就停。</pre></article><article id="panelShort"><div class="copyrow"><h3>短版提示词</h3><div><button class="kb-button" id="copyShort">复制短版提示词</button><span class="kb-copy-feedback" role="status"></span></div></div><pre lang="en" id="short">Write in clear, concise paragraphs: main point first, one idea each; lists only for truly parallel or sequential content. Use plain words, concrete examples, precise verbs; state your point directly, no invented labels or canned transitions. In Chinese, compose naturally from the start; never translate from English.
 
 Avoid:
 - 套话: &quot;delve&quot;, &quot;it&#x27;s worth noting&quot;; 综上所述、值得注意的是、众所周知、赋能、闭环.
@@ -59,8 +89,8 @@ Avoid:
 - Mannered prose (拿腔拿调): metaphor and flourish that perform instead of conveying the idea — &quot;a dial worth turning&quot;, &quot;earns its keep&quot;; 按下加速键、注入新动能、点亮、星辰大海、写进 DNA. Metaphors drag in connotations you did not choose. When a literal phrase is available, use it.
 - Translationese, syntactic and lexical: stacked 被/对于/作为/进行; nested 的-attributive chains (我们的方案的根本性的改进的可行性 → rewrite as short sentences with verbs); calques and solemn words beyond their native frequency — 铁律、基石、蓝图、征程、图景、风向标、解锁、紧盯、盯紧、钉死、钉牢、拥抱+抽象名词 (拥抱变化、拥抱趋势). Compose in Chinese from the start; do not translate from an English draft. Test: if a sentence back-translates word-for-word into smooth English, rewrite it. Prefer everyday native forms (硬性规定、过程、关注、留意、敲定、学会).</pre></article>
  </section><section class="kb-unit kb-rule" id="usage"><h2 class="kb-title">在一段熟悉的文字上试试</h2>
- <p>把提示词粘贴到个人偏好、自定义指令或使用中的 SOUL.md 里，保存后新建对话。给它一段需要修改的原文，再补充读者是谁，哪些事实必须保留。</p>
+ <p>装好 Skill 后，新建对话并点名 $bear-prose-zh。只用提示词的话，把它粘贴到个人偏好或自定义指令里再开新对话。贴上原文，告诉助手谁会读、哪些事实必须保留。</p>
  <blockquote class="kb-source">请把这段进度说明改给一起做项目的同事看。保留原文中的人数和时间，没写清楚的信息留给我补充。</blockquote>
- <p>读一遍改稿，逐个确认人名、数字和日期。遇到不符合你习惯的措辞，直接把具体偏好补进提示词。</p>
+ <p>读一遍改稿，逐个确认人名、数字和日期。遇到不合适的改动，把原句和改后那句话放在一起，告诉助手哪里变了意思。</p>
  <a href="https://github.com/fei0810/bear-anti-ai-slop-zh#readme">核对原文与版本</a></section></main>
  <footer class="kb-signoff"><a href="https://kaopubear.top/">思考问题的熊</a><a href="#top">回到开头</a></footer></body></html>
