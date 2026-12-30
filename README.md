@@ -2,6 +2,12 @@
 
 如果你希望AI能和你好好说话或者好好写作，和你分享我自己使用的系统提示词。by 熊言熊语
 
+如果你手里已经有一段稿子，可以先看[中文改稿案例](skills/bear-prose-zh/references/examples.md)，再试试[「好好说话」改稿 Skill](skills/bear-prose-zh/SKILL.md)。在能读取本项目的助手里，选一句和原文一起发就能试用。
+
+> 请按 `skills/bear-prose-zh/SKILL.md` 轻改这段随记，保留我的口气，只给正文。
+
+> 请按 `skills/bear-prose-zh/SKILL.md` 指出这则通知哪里容易让人误会，先别改。
+
 以下为两个版本系统提示词，可以直接复制到SOUL.md或者在你喜欢的AI工具中进行个人风格或偏好相关设置。
 
 ---
