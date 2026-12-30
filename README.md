@@ -1,12 +1,30 @@
-# 好好说话提示词
+# 好好说话
+
+给 AI 一段中文，说明你要发给谁、想改到什么程度。只想知道哪里容易让人误会，可以让它停在诊断。写报告、博客或讲稿，也可以直接给它材料。
+
+**原句**　维修组将于周三前对漏水位置进行检查，具体维修时间尚需等检查后再行确定。
+
+**轻改**　维修组会在周三前检查漏水的地方。什么时候修，要等检查后再定。
+
+「周三前」说的是检查的期限。要是把两句压成「周三前修好」，读起来短了，承诺也变了。
+
+[看 17 个改稿案例](skills/bear-prose-zh/references/examples.md)　[同一份材料写成报告、博客和讲稿](skills/bear-prose-zh/references/one-story.md)
+
+## 选一种用法
+
+**平时聊天**可以直接复制[通用中文基础版](prompts/通用基础版.txt)，或在[项目页](https://kaopubear.top/bear-anti-ai-slop-zh/#prompts)选用原来的长版或短版。三份提示词任选一份即可。
+
+**经常写稿**可以[下载好好说话 Skill](https://github.com/fei0810/bear-anti-ai-slop-zh/releases/latest/download/bear-prose-zh.zip)。解压后将整个 `bear-prose-zh` 目录放进客户端的技能目录。安装、更新、退回旧版以及常用问法见[使用说明](docs/usage.md)。
+
+> 用 $bear-prose-zh 读一下这则通知，哪里容易让人误会？先别改。
+>
+> 用 $bear-prose-zh 轻改这段随记。保留我的口气，只给正文。
+
+在能读仓库的助手里，也可以直接指定 [skills/bear-prose-zh/SKILL.md](skills/bear-prose-zh/SKILL.md)。完整文稿会按用途读取中文编辑规范和相应的文体说明。报告另查证据、读者和披露范围。写完仍要自己对照数字、引语和承诺。
+
+## 原版提示词
 
 如果你希望AI能和你好好说话或者好好写作，和你分享我自己使用的系统提示词。by 熊言熊语
-
-如果你手里已经有一段稿子，可以先看[中文改稿案例](skills/bear-prose-zh/references/examples.md)，再试试[「好好说话」改稿 Skill](skills/bear-prose-zh/SKILL.md)。在能读取本项目的助手里，选一句和原文一起发就能试用。
-
-> 请按 `skills/bear-prose-zh/SKILL.md` 轻改这段随记，保留我的口气，只给正文。
-
-> 请按 `skills/bear-prose-zh/SKILL.md` 指出这则通知哪里容易让人误会，先别改。
 
 以下为两个版本系统提示词，可以直接复制到SOUL.md或者在你喜欢的AI工具中进行个人风格或偏好相关设置。
 

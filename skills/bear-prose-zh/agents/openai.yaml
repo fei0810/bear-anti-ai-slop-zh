@@ -1,4 +1,4 @@
 interface:
   display_name: "好好说话"
-  short_description: "修改已有的中文稿，保留原意和口吻，也可以只指出哪里没说清楚"
-  default_prompt: "请用 $bear-prose-zh 轻改下面这段中文，保留我的口气，只给改好的正文。"
+  short_description: "按读者和用途诊断、轻改或起草中文稿，保留作者原意与语气"
+  default_prompt: "请用 $bear-prose-zh 按我的用途和修改范围处理下面的文字。只要求诊断时请停在诊断，不替我添加经历、感受或承诺。"
